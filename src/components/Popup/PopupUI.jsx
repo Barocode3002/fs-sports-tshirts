@@ -1,6 +1,5 @@
 import React from "react";
 import { IoCloseOutline } from "react-icons/io5";
-import CheckoutUI from '../Checkout/CheckoutUI' 
 
 
 const PopupUI = ({ orderPopup, setOrderPopup }) => {

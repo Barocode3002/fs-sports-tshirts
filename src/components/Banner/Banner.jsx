@@ -1,5 +1,5 @@
 import React from "react";
-import BannerImg from "../../assets/women/women2.jpg";
+import BannerImg from "../../assets/shirt/shirt17.jpeg";
 import { GrSecure } from "react-icons/gr";
 import { IoFastFood } from "react-icons/io5";
 import { GiFoodTruck } from "react-icons/gi";
@@ -27,7 +27,7 @@ const Banner = () => {
               data-aos="fade-up"
               className="text-sm text-gray-500 tracking-wide leading-5"
             >
-              Be Sportive with us!
+              Buy best sport t-shirts for summer. Order your needed quantity
             </p>
             <div className="flex flex-col gap-4">
               <div data-aos="fade-up" className="flex items-center gap-4">

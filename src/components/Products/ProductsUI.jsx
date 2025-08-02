@@ -1,15 +1,16 @@
 import React from "react";
-import Img1 from "../../assets/women/women.png";
-import Img2 from "../../assets/women/women2.jpg";
-import Img3 from "../../assets/women/women3.jpg";
-import Img4 from "../../assets/women/women4.jpg";
+import Img1 from "../../assets/shirt/shirt.png";
+import Img2 from "../../assets/shirt/shirt2.png";
+import Img3 from "../../assets/shirt/shirt3.png";
+import Img4 from "../../assets/shirt/shirt4.jpeg";
+import Img5 from "../../assets/shirt/shirt5.jpeg"
 import { FaStar } from "react-icons/fa6";
 
 const ProductsData = [
   {
     id: 1,
     img: Img1,
-    title: "Women Ethnic",
+    title: "Real Madrid",
     rating: 5.0,
     color: "white",
     aosDelay: "0",
@@ -17,7 +18,7 @@ const ProductsData = [
   {
     id: 2,
     img: Img2,
-    title: "Women western",
+    title: "Manchester City",
     rating: 4.5,
     color: "Red",
     aosDelay: "200",
@@ -25,30 +26,36 @@ const ProductsData = [
   {
     id: 3,
     img: Img3,
-    title: "Goggles",
+    title: "Real Madrid Venom",
     rating: 4.7,
-    color: "brown",
+    color: "Black and White Gradient",
     aosDelay: "400",
   },
   {
     id: 4,
     img: Img4,
-    title: "Printed T-Shirt",
+    title: "Bayern Munchen",
     rating: 4.4,
-    color: "Yellow",
+    color: "White, Orange",
     aosDelay: "600",
   },
   {
     id: 5,
-    img: Img2,
-    title: "Fashin T-Shirt",
+    img: Img5,
+    title: "Real Madrid Golden T-Shirt",
     rating: 4.5,
-    color: "Pink",
+    color: "Gold",
     aosDelay: "800",
   },
 ];
 
 const ProductsUI = () => {
+  //const navigate = useNavigate();
+
+  /*function handleViewAllClick () {
+    navigate("/Products");
+  }*/
+
   return (
     <div className="mt-14 mb-12">
       <div className="container">
@@ -93,7 +100,9 @@ const ProductsUI = () => {
           </div>
           {/* view all button */}
           <div className="flex justify-center">
-            <button className="text-center mt-10 cursor-pointer bg-primary text-white py-1 px-5 rounded-md">
+            <button className="text-center mt-10 cursor-pointer bg-primary text-white py-1 px-5 rounded-md"
+            //onClick={handleViewAllClick}
+            >
               View All Button
             </button>
           </div>

@@ -1,4 +1,7 @@
+// The main/root file of this app
+
 import React from "react";
+import { useState, useEffect } from "react"
 import Navbar from "./components/Navbar/NavbarUI";
 import Hero from "./components/Hero/HeroUI";
 import Products from "./components/Products/ProductsUI";
@@ -12,12 +15,12 @@ import Footer from "./components/Footer/FooterUI";
 import Popup from "./components/Popup/PopupUI";
 
 const App = () => {
-  const [orderPopup, setOrderPopup] = React.useState(false);
+  const [orderPopup, setOrderPopup] = useState(false); 
 
   const handleOrderPopup = () => {
     setOrderPopup(!orderPopup);
   };
-  React.useEffect(() => {
+  useEffect(() => {
     AOS.init({
       offset: 100,
       duration: 800,
